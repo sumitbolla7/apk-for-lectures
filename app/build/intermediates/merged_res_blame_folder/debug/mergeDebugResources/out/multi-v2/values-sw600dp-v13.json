@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.paramediplus.app-mergeDebugResources-78:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\sumit11\\.gradle\\caches\\9.3.0\\transforms\\6561145dc4adc142b322d2080d1027a7\\workspace\\transformed\\standard-core-1.7.14\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,93",
+                        "endLines": "2,15",
+                        "endColumns": "37,12",
+                        "endOffsets": "88,871"
+                    }
+                }
+            ]
+        }
+    ]
+}
